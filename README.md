@@ -14,7 +14,7 @@ Keep `index.html` and the `media` folder together. Without `media`, the animatio
 
 ## Deploy with GitHub Pages
 
-Push changes to `main` to deploy automatically with GitHub Actions. The site URL is shown under **Settings → Pages** after the first deployment.
+For the first deployment, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**, then run **Deploy static site to GitHub Pages** from the **Actions** tab. After that, pushes to `main` deploy automatically. The live URL appears under **Settings → Pages**.
 
 To test on your computer, open `index.html` in a browser.
 
